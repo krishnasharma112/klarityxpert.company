@@ -1,0 +1,6 @@
+body{margin:0;font-family:Arial;background:#faf7f5;color:#333}
+header{background:linear-gradient(90deg,#6f1020,#d98b1f);padding:20px;color:#fff;position:sticky;top:0}
+#search{padding:10px;width:100%;max-width:400px;border-radius:8px;border:none}
+#services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:20px}
+.card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+button{background:#6f1020;color:#fff;border:none;padding:8px 12px;border-radius:6px}
